@@ -132,6 +132,8 @@ Adres serwera: `https://www.ogarnijseo.pl/api/mcp`. Nic nie instalujesz i nie wk
 
 Działa na darmowym koncie. Pełne kroki naprawy, tematy nowych stron z liczbami i research są w planie „Dla twojego AI” (od 89 zł miesięcznie za domenę). Zacznij od [darmowego audytu](https://www.ogarnijseo.pl/audyt).
 
+Porównanie z cenami: [serwer MCP do SEO, który wybrać](https://www.ogarnijseo.pl/poradnik/serwer-mcp-do-seo). Jest w nim ogarnijseo, Senuto, Semurai, Ahrefs, darmowy serwer do Search Console i kilka innych, a także to, kiedy naszego nie brać.
+
 ## License
 
 The documentation in this repository is available under the [MIT License](LICENSE). The ogarnijseo service itself is a hosted product: [terms](https://www.ogarnijseo.pl/regulamin).
