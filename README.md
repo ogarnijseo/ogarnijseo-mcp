@@ -33,9 +33,9 @@ https://www.ogarnijseo.pl/api/mcp
 
 - **Find what to fix.** The problems from your latest audit, most urgent first, each with the affected pages.
 - **Fix and verify.** Step-by-step instructions your assistant can apply in your codebase or CMS, then a live re-check of the page to confirm the fix works.
-- **Plan new pages people actually search for.** Real questions from Google that your site doesn't answer yet, with monthly search volume from Google Ads Keyword Planner, plus research on what the top results cover.
+- **Plan new pages people actually search for.** Real questions from Google that your site doesn't answer yet, with monthly search volume in Google, plus research on what the top results cover.
 - **Read your Google Search Console.** Clicks, impressions, queries and pages, explained in plain words: what grows, what drops, what to do this week.
-- **Check AI visibility.** Whether ChatGPT recommends your business for your customers' questions, who it recommends instead, and which sources it reads.
+- **Check AI visibility.** Whether ChatGPT, Gemini and Claude recommend your business for your customers' questions, who they recommend instead, and which sources they read.
 - **See the competition.** Who Google shows above you for your customers' questions.
 
 Ready-made prompts are included, so your assistant can run common workflows in one step: fix SEO issues, write a new page, show what to do next, get recommended by AI, explain Search Console.
@@ -106,13 +106,13 @@ After connecting, just ask:
 | Problems found on your site, with descriptions | ✓ | ✓ |
 | Live re-check of a fix | ✓ | ✓ |
 | Google Search Console data | ✓ | ✓ |
-| ChatGPT visibility and competitors | ✓ | ✓ |
+| ChatGPT, Gemini and Claude visibility, competitors | ✓ | ✓ |
 | Next steps | ✓ | ✓ |
 | Step-by-step fixes and ready prompts | | ✓ |
 | Full-site crawl (up to 2,500 pages) | | ✓ |
 | New page topics with search volumes, research, writing prompts | | ✓ |
 
-The plan built for AI assistants costs 109 PLN per month. Current prices: [ogarnijseo.pl/#ceny](https://www.ogarnijseo.pl/#ceny).
+The plan built for AI assistants starts at 89 PLN per month per domain. Current prices: [ogarnijseo.pl/cennik](https://www.ogarnijseo.pl/cennik).
 
 ## Privacy
 
@@ -126,11 +126,11 @@ Email [kontakt@ogarnijseo.pl](mailto:kontakt@ogarnijseo.pl) or use the chat on [
 
 ## Po polsku
 
-**ogarnijseo MCP** łączy twoje AI (Claude, ChatGPT, Claude Code, Codex, Cursor, Lovable) z audytem twojej strony w [ogarnijseo](https://www.ogarnijseo.pl). Piszesz „popraw SEO mojej strony”, a AI wie, co jest źle, poprawia to i sprawdza na żywo, czy działa. Pokazuje też, czego ludzie szukają w Google, a ty nie masz o tym podstrony (z liczbą wyszukiwań), co mówi twoje Search Console i czy ChatGPT poleca twoją firmę.
+**ogarnijseo MCP** łączy twoje AI (Claude, ChatGPT, Claude Code, Codex, Cursor, Lovable) z audytem twojej strony w [ogarnijseo](https://www.ogarnijseo.pl). Piszesz „popraw SEO mojej strony”, a AI wie, co jest źle, poprawia to i sprawdza na żywo, czy działa. Pokazuje też, czego ludzie szukają w Google, a ty nie masz o tym podstrony (z liczbą wyszukiwań), co mówi twoje Search Console i czy ChatGPT, Gemini i Claude polecają twoją firmę.
 
 Adres serwera: `https://www.ogarnijseo.pl/api/mcp`. Nic nie instalujesz i nie wklejasz klucza: przy pierwszym połączeniu logujesz się kodem z maila i klikasz „Zezwól”. Kroki dla każdej aplikacji są wyżej, w sekcji [Connect](#connect), a w twoim panelu w zakładce „Twoje AI”.
 
-Działa na darmowym koncie. Pełne kroki naprawy, tematy nowych stron z liczbami i research są w planie „Dla twojego AI” (109 zł/mies.). Zacznij od [darmowego audytu](https://www.ogarnijseo.pl/audyt).
+Działa na darmowym koncie. Pełne kroki naprawy, tematy nowych stron z liczbami i research są w planie „Dla twojego AI” (od 89 zł miesięcznie za domenę). Zacznij od [darmowego audytu](https://www.ogarnijseo.pl/audyt).
 
 ## License
 
