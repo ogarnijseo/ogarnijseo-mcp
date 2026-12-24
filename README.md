@@ -84,7 +84,7 @@ Cursor opens the login page by itself.
 ### Gemini CLI
 
 ```bash
-gemini extensions install https://github.com/gettin-maker/ogarnijseo-mcp
+gemini extensions install https://github.com/ogarnijseo/ogarnijseo-mcp
 ```
 
 Then run `/mcp auth ogarnijseo` and log in.
