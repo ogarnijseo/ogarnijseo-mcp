@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "ogarnijseo",
-  "version": "1.4.0",
+  "version": "1.11.0",
   "description": "SEO and AI visibility for Polish-language websites: problems found on your site, new page topics with real Google search volume, Search Console data and ChatGPT visibility.",
   "author": { "name": "ogarnijseo", "email": "kontakt@ogarnijseo.pl", "url": "https://www.ogarnijseo.pl" },
   "homepage": "https://www.ogarnijseo.pl",

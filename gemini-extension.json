@@ -1,0 +1,10 @@
+{
+  "name": "ogarnijseo",
+  "version": "1.11.0",
+  "description": "SEO and AI visibility for Polish-language websites: what to fix, missing pages, Search Console data and live re-checks.",
+  "mcpServers": {
+    "ogarnijseo": {
+      "httpUrl": "https://www.ogarnijseo.pl/api/mcp"
+    }
+  }
+}

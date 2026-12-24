@@ -17,7 +17,7 @@
     "url": "https://github.com/gettin-maker/ogarnijseo-mcp",
     "source": "github"
   },
-  "version": "1.4.0",
+  "version": "1.11.0",
   "remotes": [
     {
       "type": "streamable-http",
